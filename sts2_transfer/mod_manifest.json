@@ -1,0 +1,7 @@
+{
+  "pck_name": "transfer",
+  "name": "sts2_transfer",
+  "author": "橙小幸",
+  "description": "Transfer gold to other players in multiplayer games. Use /transfer <amount> <player> command. | 多人游戏中给其他玩家转账金币。使用 /transfer <金额> <玩家名> 命令。",
+  "version": "0.0.1"
+}
